@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nom": "Bienvenu",
+        "prenom": "NICIMPAYE",
+        "age": 25,
+        "email": "bienvenu.ndayishimiye@example.com"
+    },
+    {
+        "id": 2,
+        "nom": "Alice",
+        "prenom": "Smith",
+        "age": 22,
+        "email": "alice.smith@example.com"
+    },
+    {
+        "id": 3,
+        "nom": "Bob",
+        "prenom": "Johnson",
+        "age": 28,
+        "email": "bob.johnson@example.com"
+    },
+    {
+        "id": 4,
+        "nom": "Charlie",
+        "prenom": "Brown",
+        "age": 30,
+        "email": "charlie.brown@example.com"
+    },
+    {
+        "id": 5,
+        "nom": "David",
+        "prenom": "Williams",
+        "age": 27,
+        "email": "david.williams@example.com"
+    },
+    {
+        "id": 6,
+        "nom": "Eve",
+        "prenom": "Davis",
+        "age": 24,
+        "email": "eve.davis@example.com"
+    },
+    {
+        "id": 7,
+        "nom": "Frank",
+        "prenom": "Miller",
+        "age": 29,
+        "email": "frank.miller@example.com"
+    }
+]
