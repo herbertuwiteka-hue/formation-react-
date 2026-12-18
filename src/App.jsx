@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import UseEffect from './UseEffect'
 import LoginPage from './pages/LoginPage'
+import MainPage from './pages/MainPage'
 
 function App() {
   const [nombre, setNombre] = useState(0)
@@ -11,7 +12,7 @@ function App() {
   return (
     <>
      {/* <UseEffect /> */}
-     <LoginPage />
+     <MainPage />
     </>
   //   <div className="App">
       
@@ -27,7 +28,7 @@ function App() {
   //     <button onMouseDown={() => setNombre(0)}>
   //       Reset
   //     </button>
-  //     <p>{nombre ? `Nombre: ${nombre}` : 'Le nombre est 0'}</p>
+  //     <p >{nombre ? `Nombre: ${nombre}` : 'Le nombre est 0'}</p>
   //     <p>{nombre && `Nombre: ${nombre}`}</p>
   //     {nombre? <p>Nombre: {nombre}</p> : <h2>Le nombre est 0</h2>}
 
