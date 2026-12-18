@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import UseEffect from './UseEffect'
+import LoginPage from './pages/LoginPage'
 
 function App() {
   const [nombre, setNombre] = useState(0)
@@ -9,7 +10,8 @@ function App() {
 
   return (
     <>
-     <UseEffect />
+     {/* <UseEffect /> */}
+     <LoginPage />
     </>
   //   <div className="App">
       
